@@ -1,4 +1,4 @@
-# SlideGenie — NotebookLM PPT 자동 제작
+# PPT-Maker — NotebookLM PPT 자동 제작
 
 NotebookLM으로 20~60장짜리 PPT를 자동 생성하는 대화형 웹앱입니다.
 
